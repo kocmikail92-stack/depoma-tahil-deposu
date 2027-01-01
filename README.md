@@ -1,2 +1,8 @@
 # depoma-tahil-deposu
 Depoma tahıl deposu yönetimi için depo ve uygulama projeleri
+
+## Tahılların üretimi ve kullanımı
+
+Tahıllar; buğday, arpa, mısır, yulaf ve çeltik gibi, taneleri besin olarak değerlendirilen bitkilerdir. Üretim, bölgenin iklimine ve toprağına uygun türün seçilmesiyle başlar. Tarlanın hazırlanmasının ardından tohumlar ekilir; bitkilerin gelişimi boyunca yağış ve sulama takip edilir, yabancı otlar ve hastalıklarla mücadele edilir. Başaklar ya da koçanlar olgunlaşıp taneler yeterince kuruduğunda hasat yapılır. Hasat edilen ürün harmanlanarak bitki kalıntılarından ayrılır; eleme ve temizleme işlemleriyle taş, toprak ve kırık parçalar uzaklaştırılır. Depolama öncesinde tahılın nemi ölçülür ve güvenli düzeye indirilir; böylece küflenme, böceklenme ve kalite kaybı riski azaltılır.
+
+Temiz ve kuru tahıl, çeşidine ve kalite sınıfına göre ayrılarak uygun depolara alınır. Depoda ürünün miktarı, giriş tarihi, kaynağı ve nem durumu kaydedilir; sıcaklık, havalandırma ve zararlı kontrolü düzenli izlenir. Bu takip, ürünlerin birbirine karışmasını önlemeye ve gerektiğinde doğru partiyi bulmaya yardımcı olur. Tahıllar sofralara un, ekmek, bulgur, makarna, pirinç ve kahvaltılık ürünler olarak ulaşır. Ayrıca hayvan yemlerinde kullanılır; mısır ve bazı tahıllar nişasta, yağ, biyoyakıt ve başka sanayi ürünlerinin üretiminde değerlendirilir. Depo yönetimi, hasatla tüketim arasındaki sürecin güvenli ve düzenli işlemesini sağlayarak ürün kayıplarını azaltır ve ihtiyaç duyulan tahılın zamanında sevk edilmesine katkı verir.
