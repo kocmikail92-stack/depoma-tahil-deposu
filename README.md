@@ -1,0 +1,1 @@
+Bir tahıl üreticisi firma için büyük ölçekli bir tahıl depolama sistemi geliştiriyorum. Sistem sıcaklık, nem ve tahıl miktarını takip edip uygun koşulları sağlayarak bozulma ve kayıpları azaltmayı amaçlıyor. Yaklaşık 40.000 ton tahıl için tasarlanıyor. Ekipte 29 kişiyiz. Proje şu an fikir aşamasında.
